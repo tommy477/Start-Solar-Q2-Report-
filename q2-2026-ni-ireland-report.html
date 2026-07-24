@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Q1 to Q2 2026 NI and Ireland Leads and Spend Report</title>
+<style>
+  :root {
+    --navy: #14261d;
+    --blue: #b8791a;
+    --teal: #2f8a3e;
+    --grey: #5b6b60;
+    --bg: #f4f8f4;
+    --border: #dbe8db;
+    --red: #c2460c;
+    --green: #2f8a3e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: #1d2433;
+    margin: 0;
+    padding: 40px 24px;
+  }
+  .wrap { max-width: 900px; margin: 0 auto; }
+  h1 { font-size: 26px; color: var(--navy); margin-bottom: 4px; }
+  .subtitle { color: var(--grey); font-size: 14px; margin-bottom: 32px; }
+  h2 { font-size: 17px; color: var(--navy); margin-top: 40px; margin-bottom: 14px; border-bottom: 2px solid var(--border); padding-bottom: 8px; }
+  .cards { display: flex; gap: 14px; flex-wrap: wrap; }
+  .card {
+    background: white; border: 1px solid var(--border); border-top: 3px solid #6fbf3f; border-radius: 10px;
+    padding: 16px 18px; flex: 1; min-width: 160px;
+  }
+  .card .label { font-size: 12px; color: var(--grey); text-transform: uppercase; letter-spacing: 0.03em; }
+  .card .value { font-size: 24px; font-weight: 700; color: var(--navy); margin-top: 4px; }
+  .card .sub { font-size: 12px; color: var(--grey); margin-top: 2px; }
+  table { width: 100%; border-collapse: collapse; background: white; border-radius: 8px; overflow: hidden; }
+  th, td { padding: 10px 12px; text-align: right; font-size: 13.5px; border-bottom: 1px solid var(--border); }
+  th:first-child, td:first-child { text-align: left; }
+  th { background: #eef1f6; color: var(--navy); font-weight: 600; }
+  tr:last-child td { border-bottom: none; }
+  .region-tag { display: inline-block; padding: 2px 8px; border-radius: 20px; font-size: 11px; font-weight: 600; }
+  .ire { background: #e3f1e4; color: var(--teal); }
+  .ni { background: #faf0dd; color: var(--blue); }
+  .total-row td { font-weight: 700; background: #f5f6f8; }
+  .note { font-size: 13px; color: var(--grey); margin-top: 8px; }
+  ul.insights { padding-left: 20px; font-size: 14px; line-height: 1.6; }
+  ul.insights li { margin-bottom: 8px; }
+  .banner {
+    background: var(--navy);
+    color: #eef7ee;
+    border-radius: 12px;
+    padding: 28px 28px 24px;
+    margin-bottom: 28px;
+    position: relative;
+    overflow: hidden;
+  }
+  .banner::after {
+    content: "";
+    position: absolute; right: -40px; top: -40px; width: 160px; height: 160px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(111,191,63,0.35) 0%, rgba(111,191,63,0) 70%);
+  }
+  .banner .tag {
+    display: inline-block; background: #6fbf3f; color: #14261d;
+    font-size: 11px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;
+    padding: 4px 10px; border-radius: 20px; margin-bottom: 12px;
+  }
+  .banner h1 { color: #ffffff; margin-bottom: 6px; }
+  .banner .subtitle { color: #b7d6b5; margin-bottom: 0; }
+  .split-bar { display: flex; height: 22px; border-radius: 6px; overflow: hidden; margin-top: 10px; }
+  .split-bar div { display: flex; align-items: center; justify-content: center; color: white; font-size: 11px; font-weight: 600; }
+  .up { color: var(--red); font-weight: 600; }
+  .down { color: var(--green); font-weight: 600; }
+  .flat { color: var(--grey); font-weight: 600; }
+  footer { margin-top: 40px; font-size: 12px; color: var(--grey); text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="banner">
+    <div class="tag">Start Solar</div>
+    <h1>Q1 to Q2 2026 Report: Leads and Spend in Ireland and Northern Ireland</h1>
+    <div class="subtitle">Meta Ads (TOF campaigns) · 1 January to 30 June 2026 · Source: campaign level export</div>
+  </div>
+
+  <h2>Q2 headline numbers</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="label">Total spend</div>
+      <div class="value">£34,617</div>
+      <div class="sub">IRE + NI combined</div>
+    </div>
+    <div class="card">
+      <div class="label">Total leads</div>
+      <div class="value">1,005</div>
+      <div class="sub">Form leads, both regions</div>
+    </div>
+    <div class="card">
+      <div class="label">Blended cost/lead</div>
+      <div class="value">£34.45</div>
+      <div class="sub">Weighted across regions</div>
+    </div>
+  </div>
+
+  <h2>Spend and leads by region: Q2</h2>
+  <table>
+    <thead>
+      <tr><th>Region</th><th>Spend</th><th>Leads</th><th>Cost/lead</th><th>% of spend</th><th>% of leads</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="region-tag ire">IRE</span></td>
+        <td>£29,148.56</td><td>683</td><td>£42.68</td><td>84.2%</td><td>67.9%</td>
+      </tr>
+      <tr>
+        <td><span class="region-tag ni">NI</span></td>
+        <td>£5,468.53</td><td>322</td><td>£16.98</td><td>15.8%</td><td>32.1%</td>
+      </tr>
+      <tr class="total-row">
+        <td>Total</td><td>£34,617.09</td><td>1,005</td><td>£34.45</td><td>100%</td><td>100%</td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="split-bar">
+    <div style="width:84.2%; background:#2f8a3e;">IRE spend 84.2%</div>
+    <div style="width:15.8%; background:#b8791a;">NI 15.8%</div>
+  </div>
+  <div class="split-bar">
+    <div style="width:67.9%; background:#2f8a3e;">IRE leads 67.9%</div>
+    <div style="width:32.1%; background:#b8791a;">NI 32.1%</div>
+  </div>
+
+  <h2>Monthly breakdown: Q2</h2>
+  <table>
+    <thead>
+      <tr><th>Month</th><th>Region</th><th>Spend</th><th>Leads</th><th>Cost/lead</th><th>Impressions</th><th>Reach</th><th>CTR</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>April</td><td><span class="region-tag ire">IRE</span></td><td>£8,800.37</td><td>245</td><td>£35.92</td><td>624,022</td><td>165,385</td><td>1.04%</td></tr>
+      <tr><td>April</td><td><span class="region-tag ni">NI</span></td><td>£1,795.90</td><td>101</td><td>£17.78</td><td>119,367</td><td>43,471</td><td>1.93%</td></tr>
+      <tr><td>May</td><td><span class="region-tag ire">IRE</span></td><td>£10,673.65</td><td>273</td><td>£39.10</td><td>771,315</td><td>226,891</td><td>1.16%</td></tr>
+      <tr><td>May</td><td><span class="region-tag ni">NI</span></td><td>£1,863.71</td><td>118</td><td>£15.79</td><td>126,229</td><td>47,984</td><td>1.99%</td></tr>
+      <tr><td>June</td><td><span class="region-tag ire">IRE</span></td><td>£9,674.54</td><td>165</td><td>£58.63</td><td>610,865</td><td>207,033</td><td>1.11%</td></tr>
+      <tr><td>June</td><td><span class="region-tag ni">NI</span></td><td>£1,808.92</td><td>103</td><td>£17.56</td><td>98,535</td><td>37,059</td><td>1.94%</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Ad level performance: Q2</h2>
+
+  <table style="margin-bottom:18px;">
+    <thead>
+      <tr><th>NI ad</th><th>Spend</th><th>Leads</th><th>Cost/lead</th><th>CTR</th><th>% of NI spend</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>NI – solar pv installations (andrew) – video</td><td>£2,735.04</td><td>177</td><td>£15.45</td><td>2.08%</td><td>50.0%</td></tr>
+      <tr><td>"if you don't install solar"</td><td>£2,653.39</td><td>142</td><td>£18.69</td><td>1.79%</td><td>48.5%</td></tr>
+      <tr><td>Boran Testimonial</td><td>£80.10</td><td>3</td><td>£26.70</td><td>2.99%</td><td>1.5%</td></tr>
+      <tr class="total-row"><td>NI total</td><td>£5,468.53</td><td>322</td><td>£16.98</td><td>—</td><td>100%</td></tr>
+    </tbody>
+  </table>
+
+  <table>
+    <thead>
+      <tr><th>Ireland ad</th><th>Spend</th><th>Leads</th><th>Cost/lead</th><th>CTR</th><th>% of IRE spend</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>IRE – solar pv installations (andrew) – video</td><td>£17,919.79</td><td>425</td><td>£42.16</td><td>1.02%</td><td>61.5%</td></tr>
+      <tr><td>IRE – Apr 2026 – solar doesn't work in Ireland – video</td><td>£7,298.48</td><td>150</td><td>£48.66</td><td>1.26%</td><td>25.0%</td></tr>
+      <tr><td>IRE – tesla – image</td><td>£1,900.61</td><td>65</td><td>£29.24</td><td>0.98%</td><td>6.5%</td></tr>
+      <tr><td>IRE – Apr 2026 – this roof is saving – video</td><td>£948.23</td><td>20</td><td>£47.41</td><td>1.22%</td><td>3.3%</td></tr>
+      <tr><td>IRE – Apr 2026 – Last years electric bills – video</td><td>£465.79</td><td>11</td><td>£42.34</td><td>1.35%</td><td>1.6%</td></tr>
+      <tr><td>IRE – Apr 2026 – What if your home made you money – video</td><td>£333.69</td><td>8</td><td>£41.71</td><td>1.53%</td><td>1.1%</td></tr>
+      <tr><td>IRE – Apr 2026 – Energy Bills – video</td><td>£281.97</td><td>4</td><td>£70.49</td><td>1.61%</td><td>1.0%</td></tr>
+      <tr class="total-row"><td>IRE total</td><td>£29,148.56</td><td>683</td><td>£42.68</td><td>—</td><td>100%</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Monthly breakdown: Q1 (for comparison)</h2>
+  <table>
+    <thead>
+      <tr><th>Month</th><th>Region</th><th>Spend</th><th>Leads</th><th>Cost/lead</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>January</td><td><span class="region-tag ire">IRE</span></td><td>£3,695.91</td><td>66</td><td>£56.00</td></tr>
+      <tr><td>January</td><td><span class="region-tag ni">NI</span></td><td>£3,392.25</td><td>102</td><td>£33.26</td></tr>
+      <tr><td>February</td><td><span class="region-tag ire">IRE</span></td><td>£3,651.69</td><td>86</td><td>£42.46</td></tr>
+      <tr><td>February</td><td><span class="region-tag ni">NI</span></td><td>£3,098.73</td><td>98</td><td>£31.62</td></tr>
+      <tr><td>March</td><td><span class="region-tag ire">IRE</span></td><td>£5,548.71</td><td>158</td><td>£35.12</td></tr>
+      <tr><td>March</td><td><span class="region-tag ni">NI</span></td><td>£2,765.72</td><td>132</td><td>£20.95</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Quarter on quarter: Q1 to Q2</h2>
+  <table>
+    <thead>
+      <tr><th>Metric</th><th>Q1 total</th><th>Q2 total</th><th>Change</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>IRE spend</td><td>£12,896.31</td><td>£29,148.56</td><td class="up">+126.0%</td></tr>
+      <tr><td>IRE leads</td><td>310</td><td>683</td><td class="up">+120.3%</td></tr>
+      <tr><td>IRE cost/lead</td><td>£41.60</td><td>£42.68</td><td class="flat">+2.6%</td></tr>
+      <tr><td>NI spend</td><td>£9,256.70</td><td>£5,468.53</td><td class="down">−40.9%</td></tr>
+      <tr><td>NI leads</td><td>332</td><td>322</td><td class="flat">−3.0%</td></tr>
+      <tr><td>NI cost/lead</td><td>£27.88</td><td>£16.98</td><td class="down">−39.1%</td></tr>
+      <tr class="total-row"><td>Total spend</td><td>£22,153.01</td><td>£34,617.09</td><td class="up">+56.3%</td></tr>
+      <tr class="total-row"><td>Total leads</td><td>642</td><td>1,005</td><td class="up">+56.5%</td></tr>
+      <tr class="total-row"><td>Blended cost/lead</td><td>£34.51</td><td>£34.45</td><td class="flat">−0.2%</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Q2 strategy: grow Ireland, pull back NI</h2>
+  <p style="font-size:14px; line-height:1.6; margin-top:-4px;">The Q2 plan was to increase lead volume in Ireland and deliberately pull back spend in NI, where lead volume was already at a satisfactory level. Measured against that goal, the quarter landed close to plan on both sides:</p>
+  <ul class="insights">
+    <li><strong>The NI pullback worked cleanly.</strong> Spend was cut by 41% quarter on quarter and leads only dipped 3% (332 to 322). Cost per lead also nearly halved, from £27.88 to £16.98, so the intended pullback came with a bonus efficiency gain rather than a trade off.</li>
+    <li><strong>The Ireland scale up largely delivered.</strong> Spend more than doubled (+126%) and leads grew almost in lockstep (+120%), holding blended IRE cost per lead close to flat, from £41.60 to £42.68 (+2.6%). Scaling spend that hard while barely moving cost per lead is a good outcome for a growth push.</li>
+    <li><strong>June is where the scale up strained, and creative fatigue looks like the driver.</strong> Cost per lead jumped 50% within the quarter, from £39.10 in May to £58.63 in June, while spend held flat and leads dropped from 273 to 165. The top IRE ad had been carrying well over half of IRE spend for months by that point, and the timing lines up with "solar doesn't work in Ireland" (the second largest IRE creative) being paused. Recommendation: brief and shoot a fresh batch of IRE creative for Q3 so there's a rotation ready, rather than continuing to lean on one or two ads until they wear out.</li>
+    <li><strong>Budget mix now matches the stated intent.</strong> The IRE/NI spend split moved from a near even 58/42 in Q1 to 84/16 in Q2, consistent with deliberately shifting weight toward the growth region. NI's efficiency gain means there's room to keep it lean without much lead volume risk if that split holds or tightens further in Q3.</li>
+    <li><strong>Blended cost per lead held steady,</strong> from £34.51 to £34.45, even as total spend and leads both grew about 56%. That's a reasonable sign the reallocation didn't come at the cost of overall efficiency, June aside.</li>
+  </ul>
+
+</div>
+</body>
+</html>
